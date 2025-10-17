@@ -1,0 +1,82 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-image: url(fondo.jpg);
+    background-attachment: fixed;
+}
+#contenido{
+    width: 80%;
+    margin: 0 auto;
+}
+#bienvenido{
+    color: #fff;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    float: right;
+    padding: 20px;
+}
+#menu{
+    border: 5px solid white;
+    background: url(img/fon.jpg);
+}
+#menu li{
+    display: inline-block;
+    list-style: none;
+    text-align: center;
+    padding: 15px;
+    width: 20%;
+}
+#menu li a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+#solo{
+    height: 50px;
+    width: 100%;
+    background: #e56038;
+    font-size: 30px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+}
+#uno, #dos, #tres{
+    background: #E6E6E6;
+    margin-top: 10px;
+}
+#pie{
+    background: #e56038;
+    color: #E6E6E6;
+    font-size: 30px;
+    text-align: center;
+}
+.titulo{
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+}
+#texto1{
+    width: 30px;
+    float: right;
+    padding: 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: justify;
+}
+#vid2{
+    margin-left: auto;
+    padding-right: auto;
+    padding: 30px;
+    display: block;
+}
+#cancion{
+    float: right;
+}
+#texto3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: justify;
+    padding: 30px;
+
+}
